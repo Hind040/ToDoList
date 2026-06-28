@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <button id="AT">
+      Add Task +
+    </button>
+    
+      <h1>Welcome to your place</h1>
+    
+    <button id="srt">
+      sort<img src="img/sort (1).png" alt="" id="SRT">
+    </button>
+  </header>
+
+  <div class="grid">
+
+    <div id="rd" class="column">
+      <h2>To do <span id="todoCount">|</span></h2>
+      <div class="line-red"></div>
+      <div id="todo"></div>
+    </div>
+
+    <div id="od" class="column">
+      <h2>In progress <span id="inprogressCount">|</span></h2>
+      <div class="line-orange"></div>
+      <div id="inprogress"></div>
+    </div>
+
+    <div id="gd" class="column">
+      <h2>Done <span id="doneCount">|</span></h2>
+      <div class="line-green"></div>
+      <div id="done"></div>
+    </div>
+
+  </div>
+
+  <div id="List"></div>
+
+
+  <script src="index.js" defer></script>
+</body>
+
+</html>

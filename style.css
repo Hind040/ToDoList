@@ -1,0 +1,160 @@
+body{
+    background:#ffeaf0;
+    padding:25px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+button{
+    cursor:pointer;
+}
+
+#AT,#srt{
+    background:#e49393;
+    color:white;
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    font-size: 15px;
+}
+
+#SRT{
+    height: 20px;
+    width: 20px;
+    position: relative;
+    left: 10px;
+    top: 3px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.column h2{
+    color:#555;
+    font-size:26px;
+}
+
+.line-red{
+    height:4px;
+    background:red;
+    margin:10px 0;
+}
+
+.line-orange{
+    height:4px;
+    background:orange;
+    margin:10px 0;
+}
+
+.line-green{
+    height:4px;
+    background:green;
+    margin:10px 0;
+}
+
+
+
+.formTask{
+    position:absolute;
+    top:100px;
+    width:400px;
+    margin:30px;
+    background:#ffc5d4;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.formTask input,
+.formTask select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.addBtn{
+    background:#8b0000;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    
+}
+
+.clearBtn{
+    background:gray;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+}
+
+.hidden{
+    display:none;
+}
+
+
+
+.card{
+    background:white;
+    border:4px solid;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:15px;
+}
+
+.red{
+    border-color:red;
+}
+
+.orange{
+    border-color:orange;
+}
+
+.green{
+    border-color:green;
+}
+
+.card h3{
+    margin:0;
+}
+
+.card p{
+    color:#555;
+}
+
+.actions{
+    margin-top:12px;
+    display:flex;
+    gap:10px;
+}
+
+.edit{
+    background:#facc15;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+}
+
+.delete{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+}
